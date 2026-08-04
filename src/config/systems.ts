@@ -18,12 +18,6 @@ export type SystemCatalogEntry = {
 
 export const SYSTEM_CATALOG: SystemCatalogEntry[] = [
   {
-    code: "pmo",
-    label: "PMO",
-    caption: "Projects, timelines, milestones and budgets",
-    accentToken: "pmo",
-  },
-  {
     code: "hr",
     label: "HR",
     caption: "People records, leave, payroll and hiring",
@@ -34,6 +28,12 @@ export const SYSTEM_CATALOG: SystemCatalogEntry[] = [
     label: "Finance",
     caption: "Invoices, billing runs and client ledgers",
     accentToken: "finance",
+  },
+  {
+    code: "pmo",
+    label: "PMO",
+    caption: "Projects, timelines, milestones and budgets",
+    accentToken: "pmo",
   },
 ]
 
